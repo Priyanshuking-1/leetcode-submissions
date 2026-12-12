@@ -31,5 +31,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [2396-strictly-palindromic-number](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2396-strictly-palindromic-number) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+## Two Pointers
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2396-strictly-palindromic-number) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
