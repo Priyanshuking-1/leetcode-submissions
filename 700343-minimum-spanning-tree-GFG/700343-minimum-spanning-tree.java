@@ -1,36 +1,81 @@
-class Pair{
-    int node;
-    int distance;
-    public Pair(int distance, int node){
-        this.distance = distance;
-        this.node = node;
+class MyDSU {
+    // define your DSU
+    List<Integer> rank = new ArrayList<>();
+    List<Integer> parent = new ArrayList<>();
+    List<Integer> size = new ArrayList<>();
+    public MyDSU(int n) {
+        // code here
+        for(int i = 0; i < n; i++){
+            rank.add(0);
+            parent.add(i);
+            size.add(1);
+        }
+    }
+
+    public int find(int x) {
+        // code here
+        if(x == parent.get(x)){
+            return x;
+        }
+        int ulp = find(parent.get(x));
+        parent.set(x, ulp);
+        return parent.get(x);
+    }
+
+
+    public void unionSet(int x, int y) {
+        // code here
+        int ulp_u = find(x);
+        int ulp_v = find(y);
+        if(ulp_u == ulp_v) return;
+        if(size.get(ulp_u) < size.get(ulp_v)){
+            parent.set(ulp_u, ulp_v);
+            size.set(ulp_v, size.get(ulp_v) + size.get(ulp_u));
+        }
+        else{
+            parent.set(ulp_v, ulp_u);
+            size.set(ulp_u, size.get(ulp_u) + size.get(ulp_v));
+        }
+    }
+};
+class Edge implements Comparable<Edge>{
+    int src, dest, weight;
+    Edge(int src, int dest, int wt){
+        this.src  = src;
+        this.dest = dest;
+        this.weight = wt;
+    }
+    public int compareTo(Edge compareEdge){
+        return Integer.compare(this.weight, compareEdge.weight);
     }
 }
 class Solution {
     public int primMST(ArrayList<ArrayList<ArrayList<Integer>>> adj) {
-        // code here
         int V = adj.size();
-        PriorityQueue<Pair> pq = new PriorityQueue<>((x, y) -> x.distance - y.distance);
-        int[] vis = new int[V];
-        pq.add(new Pair(0, 0));
-        int sum = 0;
-        while(pq.size() > 0){
-            int weight = pq.peek().distance;
-            int node = pq.peek().node;
-            pq.remove();
-            if(vis[node] == 1) continue;
-            vis[node] = 1;
-            sum += weight;
-            
-            for(int i = 0; i < adj.get(node).size(); i++){
-                int edW = adj.get(node).get(i).get(1);
-                int adjNode = adj.get(node).get(i).get(0);
-                if(vis[adjNode] == 0){
-                    pq.add(new Pair(edW, adjNode));
-                }
+        List<Edge> edges = new ArrayList<>();
+        for(int i = 0; i < V; i++){
+            for(int j = 0; j < adj.get(i).size(); j++){
+                int adjNode = adj.get(i).get(j).get(0);
+                int wt = adj.get(i).get(j).get(1);
+        
+                Edge temp = new Edge(i, adjNode, wt);
+                edges.add(temp);
             }
         }
-        return sum;
+        MyDSU ds = new MyDSU(V);
+        Collections.sort(edges);
+        int mstWt = 0;
+        for(int i = 0; i < edges.size(); i++){
+            int wt = edges.get(i).weight;
+            int u = edges.get(i).src;
+            int v = edges.get(i).dest;
+            
+            if(ds.find(u) != ds.find(v)){
+                mstWt += wt;
+                ds.unionSet(u, v);
+            }
+        }
+        return mstWt;
     }
 }
 
