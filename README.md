@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/1844-replace-all-digits-with-characters) |
+| [3498-reverse-degree-of-a-string](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Counting
 |  |
@@ -49,4 +50,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/1929-concatenation-of-array) |
+| [3498-reverse-degree-of-a-string](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
 <!---LeetCode Topics End-->
