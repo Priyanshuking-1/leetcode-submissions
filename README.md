@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0697-degree-of-an-array](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/0697-degree-of-an-array) |
 | [1929-concatenation-of-array](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/1929-concatenation-of-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0697-degree-of-an-array](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/0697-degree-of-an-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
