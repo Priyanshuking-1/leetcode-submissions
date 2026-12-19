@@ -53,4 +53,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/1929-concatenation-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
+## Depth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/0547-number-of-provinces) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/0547-number-of-provinces) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Priyanshuking-1/leetcode-submissions/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
